@@ -1,0 +1,26 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archives & large raw extracts
+*.zip
+Temporal_extract_V1_3.zip
+
+# Model artifacts & generated outputs
+*.pt
+*.pth
+outputs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
